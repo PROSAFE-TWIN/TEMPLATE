@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+# SPDX-License-Identifier: Apache-2.0
+
+# This file was developed with AI assistance.
+
+name: Organization checks
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  organization:
+    uses: PROSAFE-TWIN/.github/.github/workflows/organization-checks.yml@main

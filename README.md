@@ -1,2 +1,34 @@
-# repo-template
-Template that contains essential workflows, files and settings
+<!--
+SPDX-FileCopyrightText: Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V.
+SPDX-License-Identifier: Apache-2.0
+-->
+
+<!-- This file was developed with AI assistance. -->
+
+# PROSAFE-TWIN repository template
+
+A starting point for PROSAFE-TWIN repositories, with Apache-2.0 licensing and shared pull-request checks. Repositories created from this template receive its files, but not its repository settings.
+
+## Included files
+
+- [LICENSE](LICENSE): the repository's Apache-2.0 license.
+- [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt): the license text required by REUSE.
+- [CODEOWNERS](.github/CODEOWNERS): a placeholder for repository-specific ownership rules; no owners are assigned by default.
+- [Agent guidelines](AGENTS.md): directs agents to fetch the current central guidelines and provides space for repository-specific additions. Fetching depends on the agent's capabilities and network access; the link does not provide automatic inheritance.
+- [Organization checks](.github/workflows/organization-checks.yml): runs shared checks on pull requests, currently REUSE license and copyright compliance. It references the shared workflow on `main` in `PROSAFE-TWIN/.github`, so updates to those checks apply automatically.
+
+Repository ownership and required reviews are configured separately from these files.
+
+## Contributing
+
+The [organization's contribution guidelines](https://github.com/PROSAFE-TWIN/.github/blob/main/CONTRIBUTING.md) cover reporting issues, submitting changes, and AI-assisted contributions. Eligible repositories use the organization's default code of conduct, security policy, and issue and pull request templates unless they provide their own corresponding files.
+
+## License and copyright metadata
+
+Add SPDX copyright and license headers to new files using the actual copyright holder and applicable license. For files that cannot contain comments, use a neighboring `.license` file. Preserve third-party notices and add any additional license texts under `LICENSES/`.
+
+The [REUSE documentation](https://reuse.software/tutorial/) describes the metadata format. With the REUSE tool installed, check compliance from the repository root:
+
+```sh
+reuse lint
+```
