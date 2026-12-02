@@ -9,6 +9,18 @@ SPDX-License-Identifier: Apache-2.0
 
 A starting point for PROSAFE-TWIN repositories, with Apache-2.0 licensing and shared pull-request checks. Repositories created from this template receive its files, but not its repository settings.
 
+## Repository creator checklist
+
+After creating a repository, use the [TEMPLATE settings](https://github.com/PROSAFE-TWIN/TEMPLATE/settings) as the baseline. Administrative access is required; settings are not inherited from the template.
+
+- [ ] **Repository preferences:** review **Settings > General** against the template, including e.g. allowed merge methods and automatic deletion of merged branches. You may of course adjust these settings according to repository-specific differences.
+
+- [ ] **Branch rules:** in the [TEMPLATE repository](https://github.com/PROSAFE-TWIN/TEMPLATE) under **Settings > Rules > Rulesets**, export the template's branch rulesets as JSON and import them into the new repository. On GitHub Free, branch protection and branch rulesets are available for public repositories, not private repositories.
+
+- [ ] **Private vulnerability reporting:** for public repositories, enable it under **Settings > Advanced Security**. The shared security policy and reporting form do not enable this setting.
+
+- [ ] **Ownership and verification:** fill in [CODEOWNERS](.github/CODEOWNERS) with the repository's owners. Teams must be visible and have explicit write access.
+
 ## Included files
 
 - [LICENSE](LICENSE): the repository's Apache-2.0 license.
