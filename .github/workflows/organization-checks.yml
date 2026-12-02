@@ -12,5 +12,5 @@ permissions:
   contents: read
 
 jobs:
-  organization:
+  organization-checks:
     uses: PROSAFE-TWIN/.github/.github/workflows/organization-checks.yml@main
