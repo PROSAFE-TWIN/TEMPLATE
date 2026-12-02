@@ -45,4 +45,4 @@ The [REUSE documentation](https://reuse.software/tutorial/) describes the metada
 reuse lint
 ```
 
-<!-- Test PR: verify organization checks; close without merging after validation. -->
+<!-- Test PR: verify current organization checks; close without merging. Run 99b286c1. -->
