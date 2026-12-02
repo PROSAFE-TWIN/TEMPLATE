@@ -32,3 +32,5 @@ The [REUSE documentation](https://reuse.software/tutorial/) describes the metada
 ```sh
 reuse lint
 ```
+
+<!-- Test PR: verify organization checks; close without merging after validation. -->
